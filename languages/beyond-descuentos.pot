@@ -1,0 +1,807 @@
+# Copyright (C) 2026 Rodrigo Stemann
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Beyond Descuentos 2.0.0\n"
+"Report-Msgid-Bugs-To: https://www.beyondagency.cl\n"
+"POT-Creation-Date: 2026-12-10 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Domain: beyond-descuentos\n"
+
+#: includes/class-admin.php:27 includes/class-admin.php:260
+#: includes/class-campaigns.php:79
+msgid "Discount campaigns"
+msgstr ""
+
+#: includes/class-admin.php:172
+msgid "The campaign name is missing."
+msgstr ""
+
+#: includes/class-admin.php:175
+msgid "The discount must be greater than zero."
+msgstr ""
+
+#: includes/class-admin.php:178
+msgid "A percentage discount cannot exceed 100%."
+msgstr ""
+
+#: includes/class-admin.php:181
+msgid "The end date must be later than the start date."
+msgstr ""
+
+#: includes/class-admin.php:184
+msgid "Choose at least one category."
+msgstr ""
+
+#: includes/class-admin.php:187
+msgid "Choose at least one product."
+msgstr ""
+
+#: includes/class-admin.php:207
+msgctxt "short date and time, see https://www.php.net/manual/datetime.format.php"
+msgid "Y/m/d H:i"
+msgstr ""
+
+#: includes/class-admin.php:219
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: includes/class-admin.php:243
+msgctxt "campaign status"
+msgid "Live"
+msgstr ""
+
+#: includes/class-admin.php:244
+msgctxt "campaign status"
+msgid "Scheduled"
+msgstr ""
+
+#: includes/class-admin.php:245
+msgctxt "campaign status"
+msgid "Paused"
+msgstr ""
+
+#: includes/class-admin.php:246
+msgctxt "campaign status"
+msgid "Ended"
+msgstr ""
+
+#: includes/class-admin.php:252
+msgid "Campaign saved."
+msgstr ""
+
+#: includes/class-admin.php:253
+msgid "Campaign status updated."
+msgstr ""
+
+#: includes/class-admin.php:254
+msgid "Campaign deleted."
+msgstr ""
+
+#: includes/class-admin.php:255
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:261 includes/class-admin.php:452
+msgid "New campaign"
+msgstr ""
+
+#: includes/class-admin.php:266
+msgid "Store-wide discounts with a start and end date and time. The discounted price is calculated on the fly: the prices stored in the products are never modified. If several campaigns apply to the same product, the biggest discount wins (they do not stack). Products without a price are never touched."
+msgstr ""
+
+#: includes/class-admin.php:274 includes/class-admin.php:462
+msgid "Campaign"
+msgstr ""
+
+#: includes/class-admin.php:275 includes/class-admin.php:465
+msgid "Status"
+msgstr ""
+
+#: includes/class-admin.php:276 includes/class-admin.php:478
+#: includes/class-orders.php:51 includes/class-orders.php:135
+msgid "Discount"
+msgstr ""
+
+#: includes/class-admin.php:277 includes/class-admin.php:524
+msgid "Scope"
+msgstr ""
+
+#: includes/class-admin.php:278
+msgid "Dates"
+msgstr ""
+
+#: includes/class-admin.php:279
+msgid "Results"
+msgstr ""
+
+#: includes/class-admin.php:280
+msgid "Actions"
+msgstr ""
+
+#: includes/class-admin.php:284
+msgid "There are no campaigns yet."
+msgstr ""
+
+#: includes/class-admin.php:284
+msgid "Create the first one"
+msgstr ""
+
+#. translators: %s: number of orders
+#: includes/class-admin.php:309
+#, php-format
+msgid "%s order"
+msgid_plural "%s orders"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of units sold
+#: includes/class-admin.php:313
+#, php-format
+msgid "%s unit"
+msgid_plural "%s units"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: sales amount
+#: includes/class-admin.php:321
+#, php-format
+msgid "Sales %s"
+msgstr ""
+
+#. translators: %s: total savings given to customers
+#: includes/class-admin.php:327
+#, php-format
+msgid "Savings given %s"
+msgstr ""
+
+#: includes/class-admin.php:331
+msgid "No orders yet"
+msgstr ""
+
+#: includes/class-admin.php:355
+msgid "Edit"
+msgstr ""
+
+#: includes/class-admin.php:356
+msgid "Pause"
+msgstr ""
+
+#: includes/class-admin.php:356
+msgid "Activate"
+msgstr ""
+
+#: includes/class-admin.php:357
+msgid "Delete this campaign? Orders already placed do not change."
+msgstr ""
+
+#: includes/class-admin.php:357
+msgid "Delete"
+msgstr ""
+
+#: includes/class-admin.php:363
+msgid "Results: processing, completed and on-hold orders. Sales without taxes. Updated every 10 minutes."
+msgstr ""
+
+#: includes/class-admin.php:366
+msgid "General settings"
+msgstr ""
+
+#: includes/class-admin.php:370
+msgid "Discount badge"
+msgstr ""
+
+#: includes/class-admin.php:371
+msgid "Next to the price (works with any theme)"
+msgstr ""
+
+#: includes/class-admin.php:372
+msgid "On the product image (only if the theme uses the WooCommerce \"Sale\" badge)"
+msgstr ""
+
+#: includes/class-admin.php:373
+msgid "Do not show"
+msgstr ""
+
+#: includes/class-admin.php:375
+msgid "Badge color"
+msgstr ""
+
+#: includes/class-admin.php:376
+msgid "Badge font"
+msgstr ""
+
+#. translators: 1: CSS value "inherit", 2 and 3: examples of CSS font values
+#: includes/class-admin.php:381
+#, php-format
+msgid "A CSS value. %1$s = the same as the price. To use the theme font, its variable or name: e.g. %2$s or %3$s."
+msgstr ""
+
+#: includes/class-admin.php:386
+msgid "Cart and checkout"
+msgstr ""
+
+#: includes/class-admin.php:386
+msgid "Show the \"You saved $X\" row"
+msgstr ""
+
+#: includes/class-admin.php:388
+msgid "Automatic offers category"
+msgstr ""
+
+#: includes/class-admin.php:389
+msgid "Add products to a category while they have a running sale"
+msgstr ""
+
+#: includes/class-admin.php:390
+msgid "Category:"
+msgstr ""
+
+#: includes/class-admin.php:391
+msgid "Also include sale prices without dates"
+msgstr ""
+
+#: includes/class-admin.php:392
+msgid "It counts the sale set on each product (its start and end dates) and the campaigns that have this option checked. The product keeps all its categories: only this one is added. When the sale ends, it is removed."
+msgstr ""
+
+#: includes/class-admin.php:393
+msgid "If a product with other categories is in this one without a running sale, it is removed (it comes back by itself on its next sale). If this is its only category, it is left alone."
+msgstr ""
+
+#: includes/class-admin.php:396
+msgid "Save settings"
+msgstr ""
+
+#. translators: %d: minimum quantity
+#: includes/class-admin.php:406 includes/class-front.php:137
+#, php-format
+msgid "when buying %d"
+msgstr ""
+
+#. translators: %s: minimum cart amount
+#: includes/class-admin.php:410
+#, php-format
+msgid "over %s"
+msgstr ""
+
+#. translators: %s: comma-separated category names
+#: includes/class-admin.php:425
+#, php-format
+msgid "Categories: %s"
+msgstr ""
+
+#. translators: %d: number of products
+#: includes/class-admin.php:429
+#, php-format
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:431 includes/class-admin.php:525
+msgid "Whole store"
+msgstr ""
+
+#. translators: 1: scope description, 2: number of exclusions
+#: includes/class-admin.php:438
+#, php-format
+msgid "%1$s (with %2$d exclusion)"
+msgid_plural "%1$s (with %2$d exclusions)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:442
+msgid "From activation"
+msgstr ""
+
+#: includes/class-admin.php:443
+msgid "no end"
+msgstr ""
+
+#: includes/class-admin.php:452
+msgid "Edit campaign"
+msgstr ""
+
+#: includes/class-admin.php:453
+msgid "← Back to campaigns"
+msgstr ""
+
+#: includes/class-admin.php:464
+msgid "Name"
+msgstr ""
+
+#: includes/class-admin.php:464
+msgid "E.g. Black Friday"
+msgstr ""
+
+#: includes/class-admin.php:465
+msgctxt "campaign checkbox"
+msgid "Active"
+msgstr ""
+
+#: includes/class-admin.php:466
+msgid "An active campaign applies by itself between the start and end dates. If you uncheck it, it is paused and prices go back to normal instantly."
+msgstr ""
+
+#: includes/class-admin.php:467
+msgid "Start"
+msgstr ""
+
+#. translators: %s: site time zone
+#: includes/class-admin.php:471
+#, php-format
+msgid "Empty = as soon as it is activated. Time in %s."
+msgstr ""
+
+#: includes/class-admin.php:474
+msgid "End"
+msgstr ""
+
+#: includes/class-admin.php:475
+msgid "Empty = no end (until you pause it)."
+msgstr ""
+
+#: includes/class-admin.php:480
+msgid "Type"
+msgstr ""
+
+#: includes/class-admin.php:481
+msgid "Percentage (%)"
+msgstr ""
+
+#: includes/class-admin.php:482
+msgid "Fixed amount ($) per product"
+msgstr ""
+
+#: includes/class-admin.php:484
+msgid "Value"
+msgstr ""
+
+#: includes/class-admin.php:484
+msgid "E.g. 20 = 20% or $20"
+msgstr ""
+
+#: includes/class-admin.php:485
+msgid "Final price rounding"
+msgstr ""
+
+#: includes/class-admin.php:489
+msgid "No rounding"
+msgstr ""
+
+#. translators: %s: example price
+#: includes/class-admin.php:491
+#, php-format
+msgid "To the nearest ten (%s)"
+msgstr ""
+
+#. translators: %s: example price
+#: includes/class-admin.php:493
+#, php-format
+msgid "To the nearest hundred (%s)"
+msgstr ""
+
+#. translators: %s: example price
+#: includes/class-admin.php:495
+#, php-format
+msgid "To the nearest thousand (%s)"
+msgstr ""
+
+#. translators: %s: example price
+#: includes/class-admin.php:497
+#, php-format
+msgid "Ending in 990 (%s)"
+msgstr ""
+
+#. translators: %s: example price
+#: includes/class-admin.php:507
+#, php-format
+msgid "Example with a calculated price of %s. Rounding never leaves the price above the regular one."
+msgstr ""
+
+#: includes/class-admin.php:511
+msgid "Products that already have their own sale"
+msgstr ""
+
+#: includes/class-admin.php:512
+msgid "Use the lowest price between their sale and the campaign"
+msgstr ""
+
+#: includes/class-admin.php:513
+msgid "Respect their sale (the campaign leaves them alone)"
+msgstr ""
+
+#: includes/class-admin.php:514
+msgid "Apply the campaign on top of the sale price"
+msgstr ""
+
+#: includes/class-admin.php:516
+msgid "Coupons"
+msgstr ""
+
+#: includes/class-admin.php:517
+msgid "Allow coupons"
+msgstr ""
+
+#: includes/class-admin.php:518
+msgid "Block coupons if the cart has products from this campaign"
+msgstr ""
+
+#: includes/class-admin.php:522
+msgid "Which products"
+msgstr ""
+
+#: includes/class-admin.php:526
+msgid "Some categories"
+msgstr ""
+
+#: includes/class-admin.php:527
+msgid "Some products"
+msgstr ""
+
+#: includes/class-admin.php:528
+msgid "Products without a price (for example, items sold through a demo or a quote) are never touched."
+msgstr ""
+
+#: includes/class-admin.php:530
+msgid "Included categories"
+msgstr ""
+
+#: includes/class-admin.php:530
+msgid "Includes their subcategories."
+msgstr ""
+
+#: includes/class-admin.php:531
+msgid "Included products"
+msgstr ""
+
+#: includes/class-admin.php:532
+msgid "Exclude categories"
+msgstr ""
+
+#: includes/class-admin.php:533
+msgid "Exclude products"
+msgstr ""
+
+#: includes/class-admin.php:536
+msgid "Purchase conditions"
+msgstr ""
+
+#: includes/class-admin.php:536
+msgid "(optional)"
+msgstr ""
+
+#: includes/class-admin.php:538
+msgid "Minimum cart amount"
+msgstr ""
+
+#: includes/class-admin.php:538
+msgid "0 = no minimum"
+msgstr ""
+
+#: includes/class-admin.php:539
+msgid "Minimum quantity per product"
+msgstr ""
+
+#: includes/class-admin.php:539
+msgid "E.g. 2 = \"buy 2 and get the discount\". 0 or 1 = no minimum."
+msgstr ""
+
+#: includes/class-admin.php:541
+msgid "With conditions, the catalog price does not change (nor in Google Shopping): the discount applies in the cart once they are met, and the badge says so (\"-20% when buying 2\")."
+msgstr ""
+
+#: includes/class-admin.php:543
+msgid "How it is shown"
+msgstr ""
+
+#: includes/class-admin.php:545
+msgid "Badge text"
+msgstr ""
+
+#. translators: %s: example amount
+#: includes/class-admin.php:545
+#, php-format
+msgid "Automatic: -20%% or -%s"
+msgstr ""
+
+#: includes/class-admin.php:546
+msgid "Where it appears and its color are chosen in the general settings."
+msgstr ""
+
+#: includes/class-admin.php:547
+msgid "Top bar"
+msgstr ""
+
+#: includes/class-admin.php:547
+msgid "Show a bar at the top of the whole site while the campaign is live"
+msgstr ""
+
+#: includes/class-admin.php:548
+msgid "Bar text"
+msgstr ""
+
+#. translators: 1: campaign name variable, 2: discount variable, 3: end date variable
+#: includes/class-admin.php:553
+#, php-format
+msgid "Variables: %1$s, %2$s (e.g. -20%%), %3$s (end date and time)."
+msgstr ""
+
+#: includes/class-admin.php:558
+msgid "Countdown"
+msgstr ""
+
+#: includes/class-admin.php:558
+msgid "Show \"Ends in 2d 03:15:20\" (needs an end date)"
+msgstr ""
+
+#: includes/class-admin.php:559
+msgid "Bar colors"
+msgstr ""
+
+#: includes/class-admin.php:559
+msgid "Background"
+msgstr ""
+
+#: includes/class-admin.php:559
+msgid "Text"
+msgstr ""
+
+#: includes/class-admin.php:560
+msgid "Offers category"
+msgstr ""
+
+#: includes/class-admin.php:560
+msgid "Add its products to the offers category while it is live"
+msgstr ""
+
+#: includes/class-admin.php:565
+msgid "Without removing their other categories. Needs the automatic offers category turned on in the general settings."
+msgstr ""
+
+#: includes/class-admin.php:566
+msgid "Without removing their other categories. Needs the automatic offers category turned on in the general settings (it is off right now)."
+msgstr ""
+
+#: includes/class-admin.php:573 includes/class-admin.php:715
+msgid "Price preview"
+msgstr ""
+
+#: includes/class-admin.php:574
+msgid "Save campaign"
+msgstr ""
+
+#: includes/class-admin.php:603
+msgid "There are no categories."
+msgstr ""
+
+#: includes/class-admin.php:636
+msgid "Search for products…"
+msgstr ""
+
+#: includes/class-admin.php:700
+msgid "No price: not touched"
+msgstr ""
+
+#: includes/class-admin.php:702
+msgid "Excluded"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "Has its own sale: respected"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "Its own sale is already better"
+msgstr ""
+
+#: includes/class-admin.php:706
+msgid "No change"
+msgstr ""
+
+#. translators: 1: products with a discount, 2: products checked
+#: includes/class-admin.php:721
+#, php-format
+msgid "%1$s products or variations with a discount, out of %2$s checked. Nothing has been saved yet."
+msgstr ""
+
+#: includes/class-admin.php:729
+msgid "This campaign has conditions: these prices apply in the cart only when they are met."
+msgstr ""
+
+#: includes/class-admin.php:733 includes/class-admin.php:820
+msgid "Product"
+msgstr ""
+
+#: includes/class-admin.php:734 includes/class-orders.php:129
+msgid "Regular price"
+msgstr ""
+
+#: includes/class-admin.php:735
+msgid "Own sale"
+msgstr ""
+
+#: includes/class-admin.php:736
+msgid "With the campaign"
+msgstr ""
+
+#: includes/class-admin.php:737
+msgid "Actual discount"
+msgstr ""
+
+#: includes/class-admin.php:738
+msgid "Note"
+msgstr ""
+
+#: includes/class-admin.php:757
+msgid "Showing the first 500."
+msgstr ""
+
+#: includes/class-admin.php:771
+msgid "Choose…"
+msgstr ""
+
+#: includes/class-admin.php:791
+msgid "Added on the next check"
+msgstr ""
+
+#: includes/class-admin.php:791
+msgid "Would be added"
+msgstr ""
+
+#: includes/class-admin.php:792
+msgid "Removed on the next check"
+msgstr ""
+
+#: includes/class-admin.php:792
+msgid "Would be removed"
+msgstr ""
+
+#: includes/class-admin.php:793
+msgid "In it and stays"
+msgstr ""
+
+#: includes/class-admin.php:794
+msgid "In it and left alone"
+msgstr ""
+
+#. translators: %s: category name
+#: includes/class-admin.php:800
+#, php-format
+msgid "Category “%s”: status today"
+msgstr ""
+
+#: includes/class-admin.php:804
+msgid "On. Checked when products are saved, when each sale starts or ends, and once an hour."
+msgstr ""
+
+#: includes/class-admin.php:804
+msgid "Off: this is what it would do if turned on. Nothing changes yet."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-admin.php:808
+#, php-format
+msgid "Last full check: %s."
+msgstr ""
+
+#: includes/class-admin.php:813
+msgid "No product with a running sale or in the category."
+msgstr ""
+
+#: includes/class-admin.php:821
+msgid "What happens"
+msgstr ""
+
+#: includes/class-admin.php:822
+msgid "Why"
+msgstr ""
+
+#. translators: %s: campaign name
+#: includes/class-engine.php:297
+#, php-format
+msgid "Coupons cannot be used with products from the “%s” promotion."
+msgstr ""
+
+#. translators: %s: minimum cart amount
+#: includes/class-front.php:141
+#, php-format
+msgid "on orders over %s"
+msgstr ""
+
+#: includes/class-front.php:144
+msgctxt "joins two badge conditions"
+msgid "and"
+msgstr ""
+
+#: includes/class-front.php:201
+msgctxt "bar end date format, see https://www.php.net/manual/datetime.format.php"
+msgid "F j \\a\\t H:i"
+msgstr ""
+
+#: includes/class-front.php:221
+msgctxt "bar text variable"
+msgid "{name}"
+msgstr ""
+
+#: includes/class-front.php:222
+msgctxt "bar text variable"
+msgid "{discount}"
+msgstr ""
+
+#: includes/class-front.php:223
+msgctxt "bar text variable"
+msgid "{end}"
+msgstr ""
+
+#: includes/class-front.php:248 includes/class-orders.php:45
+msgid "Promotion"
+msgstr ""
+
+#: includes/class-front.php:251
+msgid "Ends in"
+msgstr ""
+
+#: includes/class-front.php:253
+msgid "Close"
+msgstr ""
+
+#: includes/class-front.php:334 includes/class-front.php:335
+msgid "You saved"
+msgstr ""
+
+#: includes/class-offers-category.php:187
+msgid "Scheduled sale of the product"
+msgstr ""
+
+#: includes/class-offers-category.php:187
+msgid "Sale price without dates"
+msgstr ""
+
+#. translators: %s: campaign name
+#: includes/class-offers-category.php:193
+#, php-format
+msgid "Campaign “%s”"
+msgstr ""
+
+#: includes/class-offers-category.php:236
+msgid "Offers is its only category: left alone"
+msgstr ""
+
+#: includes/class-offers-category.php:241
+msgid "No running sale"
+msgstr ""
+
+#. translators: %s: campaign name
+#: includes/class-orders.php:56
+#, php-format
+msgid "%s discount:"
+msgstr ""
+
+#: includes/class-orders.php:130
+msgid "each"
+msgstr ""
+
+#: includes/class-orders.php:157
+msgid "Subtotal before discount:"
+msgstr ""
+
+#: includes/class-orders.php:197
+msgid "already included in the prices"
+msgstr ""
+
+#: includes/class-plugin.php:95
+msgid "Beyond Descuentos needs WooCommerce to be active."
+msgstr ""
+
+#. Plugin description (header)
+msgid "Scheduled discount campaigns for WooCommerce: the whole store, categories or products, with start and end date and time, strikethrough prices, a discount badge, a countdown bar, purchase conditions, coupon control, an automatic offers category and a sales report per campaign. Prices are calculated on the fly; stored prices are never rewritten. Built at Beyond Agency."
+msgstr ""
