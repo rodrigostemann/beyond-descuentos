@@ -805,3 +805,17 @@ msgstr "Beyond Descuentos necesita WooCommerce activo."
 #. Plugin description (header)
 msgid "Scheduled discount campaigns for WooCommerce: the whole store, categories or products, with start and end date and time, strikethrough prices, a discount badge, a countdown bar, purchase conditions, coupon control, an automatic offers category and a sales report per campaign. Prices are calculated on the fly; stored prices are never rewritten. Built at Beyond Agency."
 msgstr "Campañas de descuento programadas para WooCommerce: toda la tienda, categorías o productos, con fecha y hora de inicio y término, precio tachado, etiqueta de descuento, barra con cuenta regresiva, condiciones de compra, control de cupones, categoría de ofertas automática y reporte de ventas por campaña. Los precios se calculan al vuelo; los precios guardados nunca se reescriben. Desarrollado en Beyond Agency."
+
+msgid "Custom development"
+msgstr "Desarrollos a medida"
+
+#. translators: %s: agency name, linked to its website.
+#, php-format
+msgid "Made by %s."
+msgstr "Hecho por %s."
+
+msgid "Need custom WordPress development?"
+msgstr "¿Necesitas un desarrollo a medida en WordPress?"
+
+msgid "Let's talk"
+msgstr "Conversemos"

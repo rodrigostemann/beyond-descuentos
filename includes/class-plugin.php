@@ -33,6 +33,7 @@ class Beyond_Descuentos_Plugin {
 
 	private function __construct() {
 		add_action( 'init', array( $this, 'load_textdomain' ), 0 );
+		Beyond_Descuentos_Credit::init();
 		add_action( 'before_woocommerce_init', array( $this, 'declare_compatibility' ) );
 		add_action( 'plugins_loaded', array( $this, 'boot' ) );
 	}

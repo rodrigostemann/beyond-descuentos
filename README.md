@@ -71,6 +71,7 @@ includes/
   class-front.php                Badge, top bar, savings row, page cache lifetime
   class-transitions.php          Cache purge and feed regeneration at each start and end
   class-orders.php               Discount details on orders and emails
+  class-credit.php               "Made by Beyond Agency" line and plugins-list link
   class-report.php               Results per campaign
   class-offers-category.php      Automatic offers category
   class-admin.php                Admin screen

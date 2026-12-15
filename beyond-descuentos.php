@@ -3,7 +3,7 @@
  * Plugin Name:          Beyond Descuentos
  * Plugin URI:           https://www.beyondagency.cl
  * Description:          Scheduled discount campaigns for WooCommerce: the whole store, categories or products, with start and end date and time, strikethrough prices, a discount badge, a countdown bar, purchase conditions, coupon control, an automatic offers category and a sales report per campaign. Prices are calculated on the fly; stored prices are never rewritten. Built at Beyond Agency.
- * Version:              2.0.0
+ * Version:              2.0.1
  * Requires at least:    6.0
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -24,7 +24,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BEYOND_DESCUENTOS_VERSION', '2.0.0' );
+define( 'BEYOND_DESCUENTOS_VERSION', '2.0.1' );
 define( 'BEYOND_DESCUENTOS_FILE', __FILE__ );
 define( 'BEYOND_DESCUENTOS_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -37,6 +37,7 @@ require_once BEYOND_DESCUENTOS_DIR . 'includes/class-report.php';
 require_once BEYOND_DESCUENTOS_DIR . 'includes/class-orders.php';
 require_once BEYOND_DESCUENTOS_DIR . 'includes/class-offers-category.php';
 require_once BEYOND_DESCUENTOS_DIR . 'includes/class-admin.php';
+require_once BEYOND_DESCUENTOS_DIR . 'includes/class-credit.php';
 
 register_activation_hook( __FILE__, array( 'Beyond_Descuentos_Plugin', 'activate' ) );
 register_deactivation_hook( __FILE__, array( 'Beyond_Descuentos_Plugin', 'deactivate' ) );

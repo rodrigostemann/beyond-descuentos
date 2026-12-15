@@ -5,7 +5,7 @@ Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
 WC requires at least: 7.0
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,6 +47,9 @@ No. The discounted price is calculated on every request through WooCommerce filt
 Orders keep their discount marks, and campaigns and settings are kept too. Reinstalling the plugin brings everything back.
 
 == Changelog ==
+
+= 2.0.1 =
+* "Made by Beyond Agency" line at the foot of the screen and a "Custom development" link in the plugins list.
 
 = 2.0.0 =
 * English base with a bundled Spanish (es_ES) translation, also used on other Spanish locales.
