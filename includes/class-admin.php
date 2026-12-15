@@ -841,7 +841,7 @@ class Beyond_Descuentos_Admin {
 		.bd-wrap .bd-status{display:inline-block;color:#fff;border-radius:3px;padding:2px 8px;font-size:12px;font-weight:600}
 		.bd-wrap .bd-cats{max-height:220px;overflow:auto;border:1px solid #c3c4c7;background:#fff;padding:8px 12px;max-width:600px}
 		.bd-wrap .bd-table td{vertical-align:top}
-		.beyond-credit{margin:32px 0 8px;color:#646970;font-size:13px;line-height:1.6;text-align:center}
+		.beyond-credit{margin:24px 0 8px;padding:14px 20px;border:1px solid #e4e4e7;border-radius:16px;background:#fff;box-shadow:0 8px 24px -12px rgba(0,0,0,.25);color:#646970;font-size:13px;line-height:1.6;text-align:center}
 		.beyond-credit a{color:#6e5cf6;font-weight:600;text-decoration:none}
 		.beyond-credit a:hover,.beyond-credit a:focus{color:#5847e0;text-decoration:underline}
 		.bd-wrap .bd-note{max-width:780px}
